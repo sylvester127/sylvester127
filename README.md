@@ -1,5 +1,5 @@
 # Hi there! I'm **sylvester127** 👋
-### 🇰🇷 A Full-Stack Developer based in South Korea with professional experience in Core Banking systems.
+### A Full-Stack Developer based in South Korea with professional experience in Core Banking systems.
 
 ---
 
